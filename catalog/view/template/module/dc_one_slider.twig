@@ -1,0 +1,93 @@
+{% if session.css %}
+    {% for css in session.css %}
+        <link href="{{ css }}" rel="stylesheet" type="text/css" />
+    {% endfor %}
+{% endif %}
+
+<div {% if attr_ID %}{{ attr_ID }}{% endif %} class="dc-one-slider">
+    <div class="dc-one-slider-container">
+
+        {% if mod_title %}
+            <div class="dc-one-slider-header">
+                <h2>{{ mod_title }}</h2>
+            </div>
+        {% endif %}
+
+        {% if mod_description %}
+            <div class="dc-one-slider-description">
+                {{ mod_description }}
+            </div>
+        {% endif %}
+
+        <div id="slideshow" class="slideshow">
+            {% if products %}
+                {% for product in products %}
+                    <div class="slide">
+                        <h2 class="slide__title slide__title--preview">
+                            {{ product.name }}
+                            <div class="slide__price">
+                                {% if product.price %}
+                                    <p class="price">
+                                        {% if not product.special %}
+                                            {{ product.price }}
+                                        {% else %}
+                                            <span class="price-new">{{ product.special }}</span> <span class="price-old">{{ product.price }}</span>
+                                        {% endif %}
+                                    </p>
+                                {% endif %}
+                            </div>
+                        </h2>
+                        <div class="slide__item">
+                            <div class="slide__inner">
+                                <img class="slide__img slide__img--small" src="{{ product.thumb }}" alt="{{ product.name }}" />
+                                <button class="action action--open" aria-label="View details"><i class="fa fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="slide__content">
+                            <div class="slide__content-scroller">
+                                <img class="slide__img slide__img--large" src="{{ product.thumb }}" alt="{{ product.name }}" />
+                                <div class="slide__details">
+                                    <h2 class="slide__title slide__title--main">{{ product.name }}</h2>
+                                    <p class="slide__description">{{ product.description }}</p>
+                                    <div class="dc-one-slider-interface ">
+                                        <form method="post" data-oc-toggle="ajax" data-oc-load="{{ cart }}" data-oc-target="#cart" class="dc-curtain-products-form">
+                                            <div class="slide__price slide__price--large">
+                                                {% if product.price %}
+                                                    <p class="price">
+                                                        {% if not product.special %}
+                                                            {{ product.price }}
+                                                        {% else %}
+                                                            <span class="price-new">{{ product.special }}</span> <span class="price-old">{{ product.price }}</span>
+                                                        {% endif %}
+                                                    </p>
+                                                {% endif %}
+                                            </div>
+                                            <button type="submit" formaction="{{ cart_add }}" class="button--buy dc-one-slider-btn dc-one-slider-btn-cart"><i class="fa fa-shopping-cart" aria-label="{{ tx_add_to_cart }}"></i></button>
+                                            <button type="submit" formaction="{{ wishlist_add }}" class="button--wish dc-one-slider-btn" aria-label="{{ tx_add_to_wishlist }}"><i class="fa fa-heart"></i></button>
+                                            <button type="submit" formaction="{{ compare_add }}" class="button--compare dc-one-slider-btn" aria-label="{{ tx_add_to_compare }}"><i class="fa fa-exchange"></i></button>
+                                            <input type="hidden" name="product_id" value="{{ product.product_id }}"/> <input type="hidden" name="quantity" value="{{ product.minimum }}"/>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+                <button class="action action--close dc-one-slider-btn" aria-label="{{ tx_close }}"><i class="fa fa-close"></i></button>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+{% if session.js %}
+    {% for js in session.js %}
+        <script src="{{ js }}" type="text/javascript"></script>
+    {% endfor %}
+{% endif %}
+
+<script>
+    (function() {
+		document.documentElement.className = 'js';
+		var slideshow = new CircleSlideshow(document.getElementById('slideshow'));
+	})();
+</script>

@@ -1,0 +1,61 @@
+.dc-one-slider{
+    background: #f2f2f2;
+    padding:50px 0px;
+}
+
+.dc-one-slider-header{
+
+}
+
+.dc-one-slider-header h2{
+    text-align: center;
+}
+
+.dc-one-slider-description{
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.dc-one-slider-interface{
+    display: flex;
+    justify-content: center; /* poziomo */
+    align-items: center;
+}
+
+.dc-one-slider .price{
+    margin:0px;
+}
+
+.dc-one-slider-btn{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    border: 1px solid #000;
+    width: 50px;
+    height: 50px;
+    font-size: 16px;
+    border-radius: 50%;
+    margin: auto 10px;
+    padding: 0px;
+}
+
+.dc-one-slider-btn:hover {
+    background: #d7c785;
+    color: #fff;
+    border-color: #d7c785;
+    transform: rotate(360deg);
+}
+
+.dc-one-slider-btn-cart{
+    background: #d7c785;
+    color: #fff;
+    border-color: #d7c785;
+}
+
+.dc-one-slider-btn-cart:hover{
+    background: #000;
+    color: #fff;
+}

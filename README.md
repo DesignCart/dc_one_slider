@@ -33,4 +33,7 @@
 </ul>
 <p>This module is ideal for premium stores, landing pages, seasonal campaigns, hero sections, and anywhere you want your products to not just appear &mdash; but <strong>make an impression</strong>. If you're looking for a slider that&rsquo;s more than a slider, something that feels <em>alive</em> and instantly elevates your store&rsquo;s visual language, DC One Slider is exactly that. ✨</p>
 <h3>Links</h3>
-<p>🌐 <strong>Design Cart Website:</strong> <a href="https://www.designcart.pl">https://www.designcart.pl</a><br/> 🧪 <strong>Extension Page (DC One Slider):</strong><br/> <a href="https://www.designcart.pl/laboratorium/274-dc-one-slider-najbardziej-interaktywny-slider-produktow-dla-opencart-4.html">https://www.designcart.pl/laboratorium/274-dc-one-slider-najbardziej-interaktywny-slider-produktow-dla-opencart-4.html</a></p>
+<p>🌐 <strong>Design Cart Website:</strong> <a href="https://www.designcart.pl">https://www.designcart.pl</a><br/> 🧪 <strong>Extension Page (DC One Slider):</strong><br/> <a href="https://www.designcart.pl/laboratorium/274-dc-one-slider-najbardziej-interaktywny-slider-produktow-dla-opencart-4.html">https://www.designcart.pl/laboratorium/274-dc-one-slider-najbardziej-interaktywny-slider-produktow-dla-opencart-4.html</a>
+<br/>
+  👨‍💻 author: <a href="https://www.designcart.pl/pawel-nosko.html">Paweł Nosko</a>
+</p>
